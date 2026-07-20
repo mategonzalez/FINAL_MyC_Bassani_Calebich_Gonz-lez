@@ -1,0 +1,14 @@
+../FATFS/Target/user_diskio.c:50:16:SPI_TxRx	32	static
+../FATFS/Target/user_diskio.c:57:13:SPI_RxBuf	32	static
+../FATFS/Target/user_diskio.c:64:13:SPI_TxBuf	32	static
+../FATFS/Target/user_diskio.c:71:16:SD_WaitReady	24	static
+../FATFS/Target/user_diskio.c:79:13:SD_Deselect	8	static
+../FATFS/Target/user_diskio.c:85:16:SD_Select	8	static
+../FATFS/Target/user_diskio.c:95:16:SD_RxDataBlock	24	static
+../FATFS/Target/user_diskio.c:108:16:SD_TxDataBlock	24	static
+../FATFS/Target/user_diskio.c:125:16:SD_SendCmd	32	static
+../FATFS/Target/user_diskio.c:160:9:SD_disk_status	16	static
+../FATFS/Target/user_diskio.c:166:9:SD_disk_initialize	40	static
+../FATFS/Target/user_diskio.c:211:9:SD_disk_read	24	static
+../FATFS/Target/user_diskio.c:235:9:SD_disk_write	24	static
+../FATFS/Target/user_diskio.c:260:9:SD_disk_ioctl	48	static
